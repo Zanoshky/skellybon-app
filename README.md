@@ -4,7 +4,7 @@
 
 <h1 align="center">Skellybon: Run</h1>
 
-<p align="center">Tap to jump, dodge obstacles and collect candy in a spooky endless runner. It is free and has no ads.</p>
+<p align="center">Tap to jump. Dodge obstacles. Collect candy in a spooky endless runner. It is free. It has no ads.</p>
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.zanoshky.runskellybonrun"><b>Google Play</b></a> ·
@@ -16,13 +16,13 @@
   <img src="docs/img/screen.webp" width="320" alt="A screen of Skellybon: Run">
 </p>
 
-This repo is the public home for Skellybon: Run users. It has bug reports and feature requests. The app is an Android game. It is free to play and has no ads. Its source is not here.
+This repo is the public home for Skellybon: Run users. Use it to report bugs and request features. The app is an Android game. It is free to play and has no ads. The source code is not in this repo.
 
 ## Quick start
 
-1. Install Skellybon: Run from Google Play. It runs on Android 10 or newer.
-2. Tap the screen to jump. That is the whole game.
-3. Collect candy in a run to open the next place and new looks.
+1. Install Skellybon: Run from Google Play. The app needs Android 10 or newer.
+2. Tap the screen to jump. This is the whole game.
+3. Collect candy in a run. Candy opens the next place and new looks.
 4. Buy a shield with candy. The shield stops one hit.
 
 ## Report a bug or ask for a feature
@@ -35,4 +35,4 @@ No GitHub account? Write to support@zanoski.com.
 
 ## License
 
-Marko Zanoski shares the text and images in this repo under [CC BY 4.0](LICENSE). The Skellybon: Run app itself is proprietary. This license does not cover it.
+Marko Zanoski shares the text and images in this repo under [CC BY 4.0](LICENSE). The Skellybon: Run app is proprietary. The license does not cover the app.

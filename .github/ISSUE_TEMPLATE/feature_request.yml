@@ -1,5 +1,5 @@
 name: Feature request
-description: "An idea for something Skellybon: Run could do."
+description: "An idea for a feature in Skellybon: Run."
 title: "[idea] "
 labels: ["enhancement"]
 body:
@@ -14,7 +14,7 @@ body:
     id: why
     attributes:
       label: Why
-      description: What would it help you do? A real example helps.
+      description: Say what it helps you do. A real example helps most.
     validations:
       required: true
   - type: dropdown
@@ -43,5 +43,5 @@ body:
     attributes:
       label: Before you send
       options:
-        - label: I searched the open issues and this idea is not there yet.
+        - label: I searched the open issues. This idea is not listed yet.
           required: true

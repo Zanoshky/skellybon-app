@@ -6,13 +6,13 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for taking the time. One problem per report, please.
-        Skellybon: Run shows no personal data, but crop out anything else on your screen before you attach a screenshot. Issues here are public.
+        Thank you for your time. Send one problem in each report.
+        Skellybon: Run shows no personal data. Crop out anything else on your screen before you attach a screenshot. Issues here are public.
   - type: input
     id: version
     attributes:
       label: App version
-      description: "Android settings, Apps, Skellybon: Run. The version is near the bottom of that page."
+      description: "Open Android settings, then Apps, then Skellybon: Run. The version is near the bottom of that page."
       placeholder: "1.0"
     validations:
       required: true
@@ -20,7 +20,7 @@ body:
     id: phone
     attributes:
       label: Phone model
-      description: Android settings, About phone.
+      description: Open Android settings, then About phone.
       placeholder: Pixel 8
     validations:
       required: true
@@ -28,7 +28,7 @@ body:
     id: android
     attributes:
       label: Android version
-      description: Android settings, About phone, Android version.
+      description: Open Android settings, then About phone, then Android version.
       placeholder: "15"
     validations:
       required: true
@@ -52,7 +52,7 @@ body:
     id: steps
     attributes:
       label: Steps to reproduce
-      description: What you did, one step per line.
+      description: Write what you did. Use one step per line.
       placeholder: |
         1. Open ...
         2. Tap ...
@@ -75,13 +75,13 @@ body:
     id: media
     attributes:
       label: Screenshot or screen recording
-      description: Drag the file in here. A short recording helps a lot.
+      description: Drag the file here. A short recording helps.
   - type: checkboxes
     id: checks
     attributes:
       label: Before you send
       options:
-        - label: I searched the open issues and this is not there yet.
+        - label: I searched the open issues. This problem is not listed yet.
           required: true
         - label: My screenshots show nothing private.
           required: true
