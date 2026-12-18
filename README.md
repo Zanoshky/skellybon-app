@@ -21,9 +21,11 @@ This repo is the public home for Skellybon: Run users. Use it to report bugs and
 ## Quick start
 
 1. Install Skellybon: Run from Google Play. The app needs Android 10 or newer.
-2. Tap the screen to jump. This is the whole game.
-3. Collect candy in a run. Candy opens the next place and new looks.
+2. Tap the right side of the screen to jump. Tap again in the air for a double jump. Tap the left side, or swipe down, to slide.
+3. Collect candy in a run. Collect 50 candies in one run to open the next place. Spend candy on new looks.
 4. Buy a shield with candy. The shield stops one hit.
+
+Read the [user guide](https://zanoshky.github.io/skellybon-app/), the [cookbook](https://zanoshky.github.io/skellybon-app/cookbook.html) and the [runbook](https://zanoshky.github.io/skellybon-app/runbook.html).
 
 ## Report a bug or ask for a feature
 

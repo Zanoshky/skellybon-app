@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Runbook · Skellybon: Run user guide</title>
+<meta name="description" content="Something wrong in Skellybon: Run? Find the symptom, read why it happens and follow the taps: candy, places, Perma Shield, Restore, refunds and leaderboard.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Runbook · Skellybon: Run user guide">
+<meta property="og:description" content="Something wrong in Skellybon: Run? Find the symptom, read why it happens and follow the taps: candy, places, Perma Shield, Restore, refunds and leaderboard.">
+<meta property="og:image" content="img/screen.webp">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="index.html"><img src="img/icon-192.png" alt="" width="30" height="30"><span>skellybon</span></a>
+  <nav class="nav" aria-label="Guide pages"><ul><li><a href="index.html"><span class="ws" aria-hidden="true">1</span>home</a></li><li><a href="guide.html"><span class="ws" aria-hidden="true">2</span>guide</a></li><li><a href="cookbook.html"><span class="ws" aria-hidden="true">3</span>cookbook</a></li><li><a href="runbook.html" aria-current="page"><span class="ws" aria-hidden="true">4</span>runbook</a></li><li><a href="faq.html"><span class="ws" aria-hidden="true">5</span>faq</a></li><li><a href="https://github.com/Zanoshky/skellybon-app/issues/new/choose"><span class="ws" aria-hidden="true">6</span>report a bug</a></li></ul></nav>
+</header>
+<div class="wrap">
+<main id="main">
+
+<div class="eyebrow">~/runbook</div>
+<h1>Runbook</h1>
+<div class="underline" aria-hidden="true"></div>
+<p class="lede">Something does not work? Find the symptom. Read why it happens. Follow the taps.</p>
+<div class="tiles"><section class="tile" id="install" aria-labelledby="install-h"><div class="title" aria-hidden="true">symptom</div><h2 id="install-h">The game does not show in Google Play, or it will not install</h2>
+<p><b>Why:</b> The game needs Android 10 or newer. Google Play hides it from older phones.</p><p><b>Fix:</b></p><ol class="steps"><li>Open Settings on the phone. Find the Android version in the About phone page.</li><li>If it is older than 10, the game cannot run on that phone.</li><li>If it is 10 or newer, update Google Play. Then search for the game again.</li></ol>
+</section>
+<section class="tile" id="candy" aria-labelledby="candy-h"><div class="title" aria-hidden="true">symptom</div><h2 id="candy-h">My candy is gone or too low</h2>
+<p><b>Why:</b> The game keeps your candy balance with Unity. It signs in to Unity when it starts. If you are signed in to Google Play Games, the balance links to that account. If not, Unity gives the phone an anonymous player id. A different phone, or a different Play Games account, has a different balance.</p><p><b>Fix:</b></p><ol class="steps"><li>Sign in to the same Google Play Games account as before.</li><li>Open the game on Wi-Fi or mobile data. Wait for the loading bar to end.</li><li>Open Settings and tap <code>ACCOUNT</code>. Check that the Google Play ID is the one you expect.</li></ol><p>Candy from a run is added when the run ends. If the phone is offline then, the game keeps the candy and adds it at the next run with a connection. If this does not help, write to support@zanoski.com with your Unity Auth ID from the <code>ACCOUNT</code> panel.</p>
+</section>
+<section class="tile" id="offline" aria-labelledby="offline-h"><div class="title" aria-hidden="true">symptom</div><h2 id="offline-h">Candy or purchases fail with a connection message</h2>
+<p><b>Why:</b> Spending candy needs the Unity service. The game says <code>Purchase failed. Please check your connection.</code> when it cannot reach it. The candy is not taken in that case.</p><p><b>Fix:</b></p><ol class="steps"><li>Turn on Wi-Fi or mobile data.</li><li>Close the game fully. Open it again and wait for the loading bar to end.</li><li>Try the purchase again.</li></ol>
+</section>
+<section class="tile" id="notenough" aria-labelledby="notenough-h"><div class="title" aria-hidden="true">symptom</div><h2 id="notenough-h">I cannot buy a skin or a shield</h2>
+<p><b>Why:</b> You have fewer candies than the price. The game says <code>Not enough candies! You need N more.</code> with the missing number.</p><p><b>Fix:</b></p><ol class="steps"><li>Check the price on the item. Skins cost 50 to 400 candies. The shield costs 50.</li><li>Play more runs. Candy from a run is yours when the run ends.</li></ol><p>If you own the item already, the button says <code>OWNED</code>, <code>EQUIPPED</code> or <code>ACTIVE</code>. You do not need to buy it again.</p>
+</section>
+<section class="tile" id="locked" aria-labelledby="locked-h"><div class="title" aria-hidden="true">symptom</div><h2 id="locked-h">A place stays locked</h2>
+<p><b>Why:</b> A place opens when you collect 50 candies in one single run on the place before it. Candies from many runs do not add up for this.</p><p><b>Fix:</b></p><ol class="steps"><li>Tap <code>STAGE</code> and read the card of the locked place.</li><li>Play on the place before it. Collect 50 or more candies in one run.</li><li>Tap <code>STAGE</code> again after that run.</li></ol>
+</section>
+<section class="tile" id="restore" aria-labelledby="restore-h"><div class="title" aria-hidden="true">symptom</div><h2 id="restore-h">Restore does not bring back the Perma Shield</h2>
+<p><b>Why:</b> Google Play gives the purchase only to the Google account that paid. Restore also needs a connection to Google Play.</p><p><b>Fix:</b></p><ol class="steps"><li>On the phone, open Google Play. Make sure the account in use is the account that paid.</li><li>Open the game. Open Settings. Tap <code>RESTORE</code>.</li><li>If the game says <code>No purchases to restore</code>, open your Google Play order history. Look for the Perma Shield order.</li></ol><p>If the order is there but Restore fails, write to support@zanoski.com. Give the order number. It starts with GPA.</p>
+</section>
+<section class="tile" id="storeoff" aria-labelledby="storeoff-h"><div class="title" aria-hidden="true">symptom</div><h2 id="storeoff-h">The game says Store is not available</h2>
+<p><b>Why:</b> Google Play Billing did not start on the phone. This happens when Google Play is out of date, when you are offline, or when the phone has no Play Store.</p><p><b>Fix:</b></p><ol class="steps"><li>Open Google Play. Check that it opens and that you are signed in.</li><li>Update Google Play. Close the game fully and open it again.</li><li>Try the purchase or Restore again after a minute.</li></ol>
+</section>
+<section class="tile" id="failed" aria-labelledby="failed-h"><div class="title" aria-hidden="true">symptom</div><h2 id="failed-h">A Perma Shield payment failed or is pending</h2>
+<p><b>Why:</b> Google Play can hold a payment for some payment methods. The game gets the shield when Google confirms the payment.</p><p><b>Fix:</b></p><ol class="steps"><li>Wait for Google Play to confirm. Check your email from Google Play.</li><li>When it is confirmed, open the game. Tap <code>RESTORE</code> in Settings if the shield is not on.</li></ol><p>The game may say <code>A purchase is already in progress</code> while the first payment is open. Wait, then try again.</p>
+</section>
+<section class="tile" id="refund" aria-labelledby="refund-h"><div class="title" aria-hidden="true">symptom</div><h2 id="refund-h">I want a refund</h2>
+<p><b>Why:</b> Google Play handles all payments. The game cannot give money back.</p><p><b>Fix:</b></p><ol class="steps"><li>Open <a href="https://play.google.com/store/account/orderhistory">Google Play order history</a> with the account that paid.</li><li>Open the Perma Shield order. Ask for a refund there if Google offers it.</li><li>If it is not offered, write to support@zanoski.com. Give the order number.</li></ol>
+</section>
+<section class="tile" id="leader" aria-labelledby="leader-h"><div class="title" aria-hidden="true">symptom</div><h2 id="leader-h">The leaderboard or achievements do not open</h2>
+<p><b>Why:</b> They need Google Play Games. If you are not signed in, the game cannot show them.</p><p><b>Fix:</b></p><ol class="steps"><li>Open the Google Play Games app on the phone. Sign in.</li><li>Close the game fully. Open it again. Tap <code>Leaderboard</code> or <code>Achievements</code>.</li></ol>
+</section>
+<section class="tile" id="lost" aria-labelledby="lost-h"><div class="title" aria-hidden="true">symptom</div><h2 id="lost-h">My looks, places and shield are gone after I removed the game</h2>
+<p><b>Why:</b> The game keeps settings, unlocked places and looks, the shield and your best score on the phone only. Removing the game deletes them. Only the candy balance and the Perma Shield purchase come back.</p><p><b>Fix:</b></p><ol class="steps"><li>Sign in to the same accounts. Tap <code>RESTORE</code> for the Perma Shield.</li><li>Open each place again by collecting 50 candies in one run.</li><li>Buy skins again with candy.</li></ol>
+</section>
+<section class="tile" id="sound" aria-labelledby="sound-h"><div class="title" aria-hidden="true">symptom</div><h2 id="sound-h">There is no sound, or no vibration</h2>
+<p><b>Why:</b> The setting is off, or the volume is at zero.</p><p><b>Fix:</b></p><ol class="steps"><li>Open Settings.</li><li>Drag <code>Sound FX</code> and <code>Music</code> up. Switch <code>Vibration</code> to <code>ON</code>.</li><li>Check that the phone is not on silent.</li></ol>
+</section>
+<section class="tile" id="slow" aria-labelledby="slow-h"><div class="title" aria-hidden="true">symptom</div><h2 id="slow-h">The game stutters</h2>
+<p><b>Why:</b> A busy phone or low memory slows the run.</p><p><b>Fix:</b></p><ol class="steps"><li>Close other apps.</li><li>Restart the phone.</li><li>Update the game in Google Play. If it keeps going, report it with the phone model and Android version.</li></ol>
+</section>
+<section class="tile" id="bug" aria-labelledby="bug-h"><div class="title" aria-hidden="true">symptom</div><h2 id="bug-h">I found a bug</h2>
+<p><b>Why:</b> Reports with a version and a phone model are the quickest to fix.</p><p><b>Fix:</b></p><ol class="steps"><li>Open Settings and tap <code>ACCOUNT</code>. Read the version.</li><li>Open the <a href="https://github.com/Zanoshky/skellybon-app/issues/new?template=bug_report.yml">bug report form</a>. Add the version, phone model, Android version and what you did.</li><li>No GitHub account? Write to support@zanoski.com.</li></ol>
+</section>
+<section class="tile" id="delete" aria-labelledby="delete-h"><div class="title" aria-hidden="true">symptom</div><h2 id="delete-h">I want my data deleted</h2>
+<p><b>Why:</b> The game keeps your player id and candy balance with Unity. The rest stays on your phone.</p><p><b>Fix:</b></p><ol class="steps"><li>Write to support@zanoski.com. Say which Play Games name you use, if any.</li><li>The privacy page says the data is deleted within 30 days.</li><li>Remove the game from the phone to delete the data on the phone.</li></ol>
+</section>
+</div>
+</main>
+<footer>
+  <div class="tile quiet">
+  <ul>
+    <li><a href="https://play.google.com/store/apps/details?id=com.zanoshky.runskellybonrun&amp;referrer=utm_source%3Dgithub-guide%26utm_medium%3Ddocs%26utm_campaign%3Dskellybon-2026-12">Google Play</a></li>
+    <li><a href="https://skellybon.zanoski.com/privacy">Privacy</a></li>
+    <li><a href="https://skellybon.zanoski.com/terms">Terms</a></li>
+    <li><a href="https://skellybon.zanoski.com">Website</a></li>
+    <li><a href="https://github.com/Zanoshky/skellybon-app/issues">Issues</a></li>
+    <li><a href="https://github.com/Zanoshky/skellybon-app/blob/main/LICENSE">License</a></li>
+  </ul>
+  <p>This guide is for Skellybon: Run 2.1. CC BY 4.0 covers the guide text and images. The game itself is proprietary. Made by Marko Zanoski.</p>
+  </div>
+</footer>
+</div>
+</body>
+</html>
